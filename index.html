@@ -5,196 +5,82 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Paraná News | Notícias do Paraná</title>
-
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: #222;
-  background: #fff;
-}
-
-header {
-  background: #c4170c;
-  color: white;
-  padding: 20px max(calc((100% - 1050px)/2), 20px);
-}
-
-.logo {
-  font-size: 34px;
-  font-weight: bold;
-  letter-spacing: -1px;
-}
-
-nav {
-  background: #a91108;
-  color: white;
-  padding: 12px max(calc((100% - 1050px)/2), 20px);
-  font-size: 14px;
-}
-
-.container {
-  max-width: 1050px;
-  margin: 35px auto;
-  padding: 0 20px;
-}
-
-.editoria {
-  color: #c4170c;
-  font-size: 14px;
-  font-weight: bold;
-  margin-bottom: 15px;
-}
-
-h1 {
-  font-size: 38px;
-  line-height: 1.15;
-  margin: 0 0 18px;
-  letter-spacing: -1px;
-}
-
-.subtitulo {
-  font-size: 19px;
-  line-height: 1.5;
-  color: #555;
-  margin-bottom: 22px;
-}
-
-.autor {
-  font-size: 13px;
-  color: #777;
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 18px;
-}
-
-.aviso {
-  background: #fff2cc;
-  border: 1px solid #e2bd55;
-  color: #684d00;
-  padding: 12px 15px;
-  margin: 20px 0;
-  font-weight: bold;
-  font-size: 13px;
-}
-
-.foto {
-  width: 100%;
-  min-height: 300px;
-  background: linear-gradient(135deg, #4b5357, #20272b);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  text-align: center;
-  font-size: 18px;
-  padding: 25px;
-}
-
-.legenda {
-  font-size: 12px;
-  color: #777;
-  margin-top: 7px;
-}
-
-.conteudo {
-  max-width: 760px;
-  margin-top: 30px;
-  font-size: 19px;
-  line-height: 1.7;
-}
-
-.conteudo p {
-  margin-bottom: 23px;
-}
-
-footer {
-  margin-top: 50px;
-  padding: 25px;
-  background: #eee;
-  color: #666;
-  text-align: center;
-  font-size: 13px;
-}
-
-@media (max-width: 600px) {
-  h1 { font-size: 29px; }
-  .container { margin-top: 25px; }
-  .conteudo { font-size: 17px; }
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f5f5f5}
+header{background:#c4170c;color:white;padding:24px max(calc((100% - 1100px)/2),20px)}
+.logo{font-size:36px;font-weight:bold}
+.tagline{font-size:13px;margin-top:5px}
+nav{background:#a91108;padding:14px max(calc((100% - 1100px)/2),20px);display:flex;gap:25px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.container{max-width:1100px;margin:35px auto;padding:0 20px}
+h1{font-size:32px;margin-bottom:10px}
+.intro{color:#666;line-height:1.6;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:white;padding:24px;border-radius:5px;border-top:4px solid #c4170c;box-shadow:0 2px 8px #0000000d}
+.card h2{font-size:20px;margin:0 0 12px}
+.card p{font-size:14px;color:#666;line-height:1.5;min-height:42px}
+.card a{display:inline-block;background:#c4170c;color:white;padding:11px 16px;text-decoration:none;border-radius:3px;font-size:14px;font-weight:bold}
+.card a:hover{background:#a91108}
+footer{margin-top:55px;padding:25px;background:#222;color:#ccc;text-align:center;font-size:12px;line-height:1.7}
+@media(max-width:600px){.logo{font-size:29px}h1{font-size:26px}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">PARANÁ NEWS</div>
+<div class="logo">PARANÁ NEWS</div>
+<div class="tagline">Informação e notícias do Paraná</div>
 </header>
 
 <nav>
-  Paraná &nbsp; | &nbsp; Brasil &nbsp; | &nbsp; Trânsito &nbsp; | &nbsp; Rodovias
+<a href="#parana">Paraná</a>
+<a href="https://www.bandab.com.br/noticias-parana/" target="_blank">Notícias</a>
+<a href="https://www.bandab.com.br/ultimas-noticias/" target="_blank">Últimas notícias</a>
+<a href="https://www.bemparana.com.br/" target="_blank">Bem Paraná</a>
 </nav>
 
-<main class="container">
+<main class="container" id="parana">
+<h1>Notícias do Paraná</h1>
+<p class="intro">
+Acompanhe informações, acontecimentos e atualizações
+sobre o Paraná. Consulte também os principais portais
+de notícias do estado.
+</p>
 
-  <div class="editoria">TRÂNSITO</div>
+<div class="grid">
 
-  <h1>
-    Jeep perde o controle e bate contra árvore na BR-116, no Paraná; três mulheres ficam feridas
-  </h1>
+<div class="card">
+<h2>Banda B</h2>
+<p>Notícias, segurança, trânsito e acontecimentos em todo o Paraná.</p>
+<a href="https://www.bandab.com.br/noticias-parana/" target="_blank">Acessar notícias</a>
+</div>
 
-  <div class="subtitulo">
-    Veículo seguia em direção a São Paulo. As três ocupantes foram encaminhadas ao hospital.
-  </div>
+<div class="card">
+<h2>Bem Paraná</h2>
+<p>Informações sobre Curitiba, Paraná, Brasil e atualidades.</p>
+<a href="https://www.bemparana.com.br/" target="_blank">Acessar notícias</a>
+</div>
 
-  <div class="autor">
-    Redação Paraná News<br>
-    Publicado em 22/12/2026
-  </div>
+<div class="card">
+<h2>Agência Estadual</h2>
+<p>Notícias e comunicados oficiais do Governo do Paraná.</p>
+<a href="https://www.parana.pr.gov.br/" target="_blank">Acessar portal</a>
+</div>
 
-  <div class="aviso">
-    SIMULAÇÃO — NOTÍCIA FICTÍCIA CRIADA PARA UMA BRINCADEIRA.
-    NÃO CORRESPONDE A UMA OCORRÊNCIA REAL.
-  </div>
+<div class="card">
+<h2>Gazeta do Povo</h2>
+<p>Cobertura jornalística de política, economia e acontecimentos do Paraná.</p>
+<a href="https://www.gazetadopovo.com.br/parana/" target="_blank">Acessar notícias</a>
+</div>
 
-  <div class="foto">
-    IMAGEM ILUSTRATIVA DE UM JEEP EM UMA RODOVIA
-  </div>
-
-  <div class="legenda">
-    Imagem ilustrativa. Ocorrência fictícia.
-  </div>
-
-  <section class="conteudo">
-
-    <p>
-      Um acidente fictício envolvendo um Jeep mobilizou equipes de socorro na BR-116, no Paraná. O veículo seguia em direção a São Paulo quando a condutora teria perdido o controle da direção e colidido contra uma árvore às margens da rodovia.
-    </p>
-
-    <p>
-      No automóvel estavam três mulheres, de 39, 26 e 14 anos, que vinham do Rio Grande do Sul e viajavam juntas com destino ao estado de São Paulo.
-    </p>
-
-    <p>
-      Na situação imaginada, as três ocupantes ficaram feridas e foram encaminhadas ao hospital para receber atendimento médico.
-    </p>
-
-    <p>
-      A mulher de 39 anos, que conduzia o Jeep no momento do acidente fictício, teria sofrido os ferimentos mais graves.
-    </p>
-
-    <p>
-      As circunstâncias descritas fazem parte de uma narrativa inventada para fins de humor.
-    </p>
-
-  </section>
-
+</div>
 </main>
 
 <footer>
-  Paraná News © 2026<br>
-  Portal demonstrativo. Conteúdo inteiramente fictício.
+PARANÁ NEWS © 2026<br>
+Página demonstrativa independente. Links direcionam a veículos externos.
+Não somos afiliados aos portais mencionados.
 </footer>
 
 </body>
