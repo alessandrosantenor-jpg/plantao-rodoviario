@@ -3,81 +3,223 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paraná News | Informação do Paraná</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Paraná News | Notícias do Paraná</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f3f3f3;color:#252525;font-family:Arial,sans-serif}
-header{background:#c4170c;color:white;padding:22px max(calc((100% - 1100px)/2),20px)}
-.logo{font-size:36px;font-weight:800}
-.tagline{font-size:13px;margin-top:5px}
-nav{background:#a91108;padding:13px max(calc((100% - 1100px)/2),20px);display:flex;gap:25px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-.container{max-width:1050px;margin:30px auto;padding:0 20px}
-.article{background:white;padding:35px;border-radius:4px;box-shadow:0 2px 10px #0000000b}
-.category{color:#c4170c;font-weight:bold;font-size:13px;text-transform:uppercase}
-h1{font-size:35px;line-height:1.2;margin:12px 0}
-.subtitle{font-size:18px;color:#666;line-height:1.5}
-.meta{font-size:12px;color:#888;margin:20px 0}
-.photo{height:380px;background:#e5e5e5;display:flex;align-items:center;justify-content:center;color:#666;text-align:center;margin:25px 0}
-.story{font-size:17px;line-height:1.85}
-.story p{margin:0 0 20px}
-.fiction{font-size:11px;color:#888;margin-top:25px}
-.related{margin-top:25px;background:white;padding:25px}
-.related h2{font-size:19px;margin-top:0}
-.related a{display:inline-block;color:#b5170c;margin:8px 15px 8px 0;text-decoration:none;font-size:14px}
-footer{background:#222;color:#ccc;text-align:center;padding:24px;margin-top:35px;font-size:12px}
-@media(max-width:600px){.article{padding:20px}h1{font-size:27px}.photo{height:230px}.logo{font-size:29px}}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f3f3;
+    color: #252525;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #c4170c;
+    color: white;
+    padding: 22px max(calc((100% - 1100px)/2), 20px);
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.tagline {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+nav {
+    background: #a91108;
+    padding: 14px max(calc((100% - 1100px)/2), 20px);
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.article {
+    background: white;
+    padding: 35px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px #0000000b;
+}
+
+.category {
+    color: #c4170c;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.meta {
+    font-size: 12px;
+    color: #888;
+    margin: 20px 0;
+}
+
+.photo {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+    margin: 25px 0;
+    border-radius: 4px;
+}
+
+.story {
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.story p {
+    margin: 0 0 20px;
+}
+
+.fiction {
+    font-size: 11px;
+    color: #888;
+    margin-top: 25px;
+}
+
+footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 24px;
+    margin-top: 40px;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .article {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .photo {
+        height: 250px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">PARANÁ NEWS</div>
-<div class="tagline">Informação e notícias do Paraná</div>
+    <div class="logo">PARANÁ NEWS</div>
+    <div class="tagline">Informação e notícias do Paraná</div>
 </header>
 
 <nav>
-<a href="#">Início</a>
-<a href="#materia">Notícia em destaque</a>
-<a href="#portais">Outros portais</a>
+    <a href="https://www.bandab.com.br/" target="_blank">Banda B</a>
+
+    <a href="https://www.bemparana.com.br/" target="_blank">Bem Paraná</a>
+
+    <a href="https://www.parana.pr.gov.br/" target="_blank">Agência Estadual</a>
+
+    <a href="https://www.gazetadopovo.com.br/parana/" target="_blank">Gazeta do Povo</a>
 </nav>
 
 <main class="container">
-<article class="article" id="materia">
-<div class="category">Paraná · Trânsito</div>
 
-<h1>Jeep perde o controle e bate contra árvore na BR-116, no Paraná; três mulheres ficam feridas</h1>
+<article class="article">
 
-<div class="meta">22 de dezembro de 2026 · Redação Paraná News</div>
+    <div class="category">Paraná · Trânsito</div>
 
-<img src="jeep-acidente.png"
-     alt="Imagem ilustrativa de um Jeep danificado junto a uma árvore"
-     style="width:100%;height:380px;object-fit:cover;margin:25px 0;border-radius:4px;">
+    <h1>
+    Jeep perde o controle e bate contra árvore na BR-116, no Paraná; três mulheres gaúchas ficam feridas
+    </h1>
 
-<div class="story">
-<p>Um acidente envolvendo um Jeep mobilizou equipes de socorro na BR-116, no Paraná. O veículo seguia em direção a São Paulo quando a condutora perdeu o controle da direção e acabou colidindo contra uma árvore às margens da rodovia.</p>
+    <div class="meta">
+        22 de dezembro de 2026 · Redação Paraná News
+    </div>
 
-<p>No automóvel estavam três mulheres que vinham do RS (Rio Grande do Sul), de 39, 26 e 14 anos, que viajavam juntas com destino ao estado de São Paulo.</p>
+    <img
+        class="photo"
+        src="jeep-acidente.png"
+        alt="Imagem ilustrativa de um Jeep danificado junto a uma árvore">
 
-<p>Com a força do impacto, as três ocupantes ficaram feridas e foram encaminhadas ao hospital para receber atendimento médico.</p>
+    <div class="story">
 
-<p>A mulher de 39 anos, que conduzia o Jeep no momento do acidente, foi a que sofreu os ferimentos mais graves e permanece sob maiores cuidados médicos.</p>
+        <p>
+        Um acidente envolvendo um Jeep mobilizou equipes de socorro na BR-116, no Paraná, nesta terça-feira (22 de dezembro). A colisão aconteceu por volta das 15h, quando o veículo, que seguia em direção a São Paulo, perdeu o controle e bateu contra uma árvore às margens da rodovia.
+        </p>
 
-<p>As circunstâncias que provocaram a perda de controle do veículo ainda não foram esclarecidas.</p>
-</div>
+        <p>
+        No automóvel estavam três mulheres gaúchas: uma mulher de 39 anos, que conduzia o veículo, e duas irmãs, de 26 e 14 anos. A motorista é prima das outras duas ocupantes.
+        </p>
 
-<div class="fiction">Conteúdo fictício — matéria demonstrativa.</div>
+        <p>
+        Com a força do impacto, as três mulheres ficaram feridas e foram encaminhadas ao hospital para atendimento médico.
+        </p>
+
+        <p>
+        As duas irmãs apresentaram ferimentos leves e foram socorridas conscientes. Já a mulher de 39 anos, que estava ao volante, apresentou o quadro mais grave e precisou de maiores cuidados médicos.
+        </p>
+
+        <p>
+        Os pertences pessoais das três ocupantes também foram levados junto com elas ao hospital. Enquanto isso, familiares estão se deslocando para buscar as vítimas e prestar o apoio necessário.
+        </p>
+
+        <p>
+        As circunstâncias que provocaram a perda de controle do Jeep ainda não foram esclarecidas.
+        </p>
+
+    </div>
+
+    <div class="fiction">
+        Matéria fictícia para fins demonstrativos. Imagem ilustrativa.
+    </div>
+
 </article>
 
-<section class="related" id="portais">
-<h2>Outros portais de notícias do Paraná</h2>
-<a href="https://www.bandab.com.br/" target="_blank">Banda B ↗</a>
-<a href="https://www.bemparana.com.br/" target="_blank">Bem Paraná ↗</a>
-<a href="https://www.parana.pr.gov.br/" target="_blank">Agência Estadual ↗</a>
-<a href="https://www.gazetadopovo.com.br/parana/" target="_blank">Gazeta do Povo ↗</a>
-</section>
 </main>
 
-<footer>PARANÁ NEWS © 2026 · Portal demonstrativo independente.</footer>
+<footer>
+    PARANÁ NEWS © 2026
+    <br>
+    Portal demonstrativo independente.
+</footer>
+
 </body>
 </html>
