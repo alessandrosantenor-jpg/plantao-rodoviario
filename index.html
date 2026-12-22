@@ -7,23 +7,26 @@
 <title>Paraná News | Notícias do Paraná</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f5f5f5}
-header{background:#c4170c;color:white;padding:24px max(calc((100% - 1100px)/2),20px)}
+body{margin:0;background:#f2f2f2;color:#222;font-family:Arial,sans-serif}
+header{background:#c4170c;color:white;padding:22px max(calc((100% - 1100px)/2),20px)}
 .logo{font-size:36px;font-weight:bold}
 .tagline{font-size:13px;margin-top:5px}
 nav{background:#a91108;padding:14px max(calc((100% - 1100px)/2),20px);display:flex;gap:25px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
-.container{max-width:1100px;margin:35px auto;padding:0 20px}
-h1{font-size:32px;margin-bottom:10px}
-.intro{color:#666;line-height:1.6;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:white;padding:24px;border-radius:5px;border-top:4px solid #c4170c;box-shadow:0 2px 8px #0000000d}
-.card h2{font-size:20px;margin:0 0 12px}
-.card p{font-size:14px;color:#666;line-height:1.5;min-height:42px}
-.card a{display:inline-block;background:#c4170c;color:white;padding:11px 16px;text-decoration:none;border-radius:3px;font-size:14px;font-weight:bold}
-.card a:hover{background:#a91108}
-footer{margin-top:55px;padding:25px;background:#222;color:#ccc;text-align:center;font-size:12px;line-height:1.7}
-@media(max-width:600px){.logo{font-size:29px}h1{font-size:26px}}
+.container{max-width:1100px;margin:30px auto;padding:0 20px}
+.category{color:#c4170c;font-weight:bold;font-size:13px;text-transform:uppercase}
+h1{font-size:34px;line-height:1.2;margin:12px 0}
+.subtitle{font-size:18px;color:#555;line-height:1.5}
+.date{font-size:12px;color:#888;margin:18px 0}
+.hero{width:100%;height:360px;background:#ddd;display:flex;align-items:center;justify-content:center;color:#666;text-align:center;margin:22px 0;border-radius:4px}
+.hero span{padding:20px}
+.article{background:white;padding:28px;line-height:1.8;font-size:16px}
+.notice{background:#fff3cd;border-left:5px solid #d49a00;padding:14px;margin-bottom:20px;font-size:13px;font-weight:bold}
+.related{margin-top:35px;background:white;padding:22px}
+.related h2{font-size:19px}
+.related a{display:block;color:#b5170c;margin:12px 0;text-decoration:none}
+footer{background:#222;color:#ccc;text-align:center;padding:25px;font-size:12px;margin-top:40px}
+@media(max-width:600px){h1{font-size:27px}.hero{height:220px}.logo{font-size:29px}}
 </style>
 </head>
 <body>
@@ -34,53 +37,48 @@ footer{margin-top:55px;padding:25px;background:#222;color:#ccc;text-align:center
 </header>
 
 <nav>
-<a href="#parana">Paraná</a>
-<a href="https://www.bandab.com.br/noticias-parana/" target="_blank">Notícias</a>
-<a href="https://www.bandab.com.br/ultimas-noticias/" target="_blank">Últimas notícias</a>
-<a href="https://www.bemparana.com.br/" target="_blank">Bem Paraná</a>
+<a href="#">Início</a>
+<a href="#materia">Matéria em destaque</a>
+<a href="#fontes">Outros portais</a>
 </nav>
 
-<main class="container" id="parana">
-<h1>Notícias do Paraná</h1>
-<p class="intro">
-Acompanhe informações, acontecimentos e atualizações
-sobre o Paraná. Consulte também os principais portais
-de notícias do estado.
-</p>
+<main class="container" id="materia">
 
-<div class="grid">
+<div class="category">Paraná · Trânsito</div>
 
-<div class="card">
-<h2>Banda B</h2>
-<p>Notícias, segurança, trânsito e acontecimentos em todo o Paraná.</p>
-<a href="https://www.bandab.com.br/noticias-parana/" target="_blank">Acessar notícias</a>
+<h1>Jeep perde o controle e bate contra árvore na BR-116, no Paraná; três mulheres ficam feridas</h1>
+
+<p class="subtitle">Relato fictício criado para uma brincadeira. A situação descrita não corresponde a uma ocorrência real.</p>
+
+<div class="date">22 de dezembro de 2026</div>
+
+<div class="hero">
+<span>ESPAÇO PARA A FOTO DO JEEP<br>Imagem ilustrativa</span>
 </div>
 
-<div class="card">
-<h2>Bem Paraná</h2>
-<p>Informações sobre Curitiba, Paraná, Brasil e atualidades.</p>
-<a href="https://www.bemparana.com.br/" target="_blank">Acessar notícias</a>
+<div class="article">
+<div class="notice">
+SIMULAÇÃO — ESTA É UMA MATÉRIA FICTÍCIA. NÃO REPRESENTA UM ACIDENTE REAL.
 </div>
 
-<div class="card">
-<h2>Agência Estadual</h2>
-<p>Notícias e comunicados oficiais do Governo do Paraná.</p>
-<a href="https://www.parana.pr.gov.br/" target="_blank">Acessar portal</a>
-</div>
+<p>Uma situação imaginária envolvendo um veículo Jeep na BR-116, no Paraná, é o tema desta matéria demonstrativa.</p>
 
-<div class="card">
-<h2>Gazeta do Povo</h2>
-<p>Cobertura jornalística de política, economia e acontecimentos do Paraná.</p>
-<a href="https://www.gazetadopovo.com.br/parana/" target="_blank">Acessar notícias</a>
-</div>
+<p>O conteúdo foi elaborado como parte de uma simulação de portal de notícias, sem relação com qualquer ocorrência real ou com pessoas identificáveis.</p>
 
 </div>
+
+<section class="related" id="fontes">
+<h2>Mais notícias do Paraná</h2>
+<a href="https://www.bandab.com.br/" target="_blank">Banda B — Notícias do Paraná ↗</a>
+<a href="https://www.bemparana.com.br/" target="_blank">Bem Paraná ↗</a>
+<a href="https://www.parana.pr.gov.br/" target="_blank">Agência Estadual de Notícias ↗</a>
+<a href="https://www.gazetadopovo.com.br/parana/" target="_blank">Gazeta do Povo ↗</a>
+</section>
+
 </main>
 
 <footer>
-PARANÁ NEWS © 2026<br>
-Página demonstrativa independente. Links direcionam a veículos externos.
-Não somos afiliados aos portais mencionados.
+PARANÁ NEWS © 2026 · Página demonstrativa independente.
 </footer>
 
 </body>
